@@ -1,10 +1,10 @@
 {
-  "version": 2,
+  "version": 3,
   "companies": [
     {
       "id": "mueller-gruppe",
       "name": "Unternehmensgruppe Theo Müller",
-      "reason": "Eigentümer Theo Müller bestätigte Anfang Dezember 2023 Kontakte zu AfD-Chefin Alice Weidel; dem Handelsblatt sagte er, er habe sich bereits öfter mit ihr getroffen. Im September 2026 forderte er laut dpa und Welt am Sonntag Bundeskanzler Merz auf, mit Unterstützung der AfD zu regieren („Schwarz und Blau“).",
+      "reason": "Eigentümer Theo Müller bestätigte Anfang Dezember 2023 Kontakte zu AfD-Chefin Alice Weidel; dem Handelsblatt sagte er, er habe sich bereits öfter mit ihr getroffen. Im September 2026 forderte er laut dpa und Welt am Sonntag Bundeskanzler Merz auf, mit Unterstützung der AfD zu regieren („Schwarz und Blau“). Das Landgericht Hamburg wertete im Februar 2026 die Aussage „Theo Müller unterstützt die AfD“ als zulässige Meinungsäußerung (nicht rechtskräftig).",
       "sourceUrl": "https://www.leinetal24.de/wirtschaft/treffen-alice-weidel-freundin-kontakt-afd-theo-mueller-muellermilch-zr-92812125.html",
       "sources": [
         {
@@ -14,6 +14,10 @@
         {
           "label": "leinetal24/dpa (Sept. 2026): Müller fordert „Schwarz-Blau“",
           "url": "https://www.leinetal24.de/welt/molkerei-unternehmer-mueller-fordert-merz-zu-schwarz-blau-auf-zr-94488950.html"
+        },
+        {
+          "label": "ZDFheute (Feb. 2026): Müller verliert vor Gericht gegen Campact",
+          "url": "https://www.zdfheute.de/politik/deutschland/gericht-campact-theo-mueller-afd-unterstuetzer-100.html"
         }
       ],
       "sourceCheckedAt": "2026-11-29",
@@ -45,6 +49,27 @@
       "plantCodes": [
         "DE BY 718 EG"
       ]
+    },
+    {
+      "id": "spreewaelder-hirsemuehle",
+      "name": "Spreewälder Hirsemühle",
+      "reason": "Laut Utopia (Oktober 2019) war Inhaber Jan Plessow damals Mitglied des Vorstands der AfD Spree-Neiße. Alnatura, dennree, Weiling, Biomare und BioCompany nahmen die Produkte deshalb 2019 aus dem Sortiment; Correctiv bestätigte die Auslistung 2025. Ob er heute noch Funktionen in der AfD hat, ist nicht belegt (Stand der Quellen: 2019).",
+      "sourceUrl": "https://utopia.de/alnatura-afd-hirse-dennree-biomare_159859/",
+      "sources": [
+        {
+          "label": "Utopia (Okt. 2019): Alnatura listet „AfD-Hirse“ aus",
+          "url": "https://utopia.de/alnatura-afd-hirse-dennree-biomare_159859/"
+        },
+        {
+          "label": "Correctiv (Nov. 2025): Faktencheck zur Auslistung 2019",
+          "url": "https://correctiv.org/faktencheck/2025/11/14/erika-steinbach-wollte-alnatura-boykottieren-und-verdrehte-dabei-ein-ereignis-aus-2019/"
+        }
+      ],
+      "sourceCheckedAt": "2026-11-29",
+      "brands": [
+        "Spreewälder Hirsemühle"
+      ],
+      "plantCodes": []
     }
   ]
 }
