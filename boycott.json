@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "companies": [
     {
       "id": "mueller-gruppe",
@@ -18,6 +18,18 @@
         {
           "label": "ZDFheute (Feb. 2026): Müller verliert vor Gericht gegen Campact",
           "url": "https://www.zdfheute.de/politik/deutschland/gericht-campact-theo-mueller-afd-unterstuetzer-100.html"
+        },
+        {
+          "label": "Müller Group: Marken Milchprodukte (Zugehörigkeit)",
+          "url": "https://www.muellergroup.com/en/brands-company/dairy-products"
+        },
+        {
+          "label": "Müller Group: Marken Fisch, Feinkost, Dressings, Saucen",
+          "url": "https://www.muellergroup.com/en/brands-company/fish-delicatessen-dressings-sauces"
+        },
+        {
+          "label": "Müller Group: Marken pflanzliche Alternativen",
+          "url": "https://www.muellergroup.com/en/brands-company/pflanzliche-alternativen"
         }
       ],
       "sourceCheckedAt": "2026-11-29",
@@ -33,15 +45,39 @@
         "Müller Corner",
         "Müller Light",
         "Müller Rice",
+        "Müller Vegan",
         "Weihenstephan",
         "Molkerei Weihenstephan",
         "Sachsenmilch",
         "Landliebe",
-        "Käserei Loose"
+        "Puddis",
+        "Südmilch",
+        "Mondelice",
+        "Käserei Loose",
+        "Almhof",
+        "Harzbube",
+        "Bönsel",
+        "Käserei Rusack",
+        "Elinas",
+        "Lünebest",
+        "Biotiful",
+        "Pragolaktos",
+        "Lisner",
+        "Nadler",
+        "Hamker",
+        "Graal",
+        "Berief",
+        "T.M.A. Handelsgesellschaft mbH"
       ],
       "ambiguousBrands": [
         "Müller",
-        "Loose"
+        "Loose",
+        "Rusack",
+        "Homann",
+        "Nordsee",
+        "Neptun",
+        "Mealbox",
+        "Kuchnia Staropolska"
       ],
       "barcodePrefixes": [
         "4025500"
