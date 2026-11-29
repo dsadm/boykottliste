@@ -1,13 +1,23 @@
 {
-  "version": 1,
+  "version": 2,
   "companies": [
     {
       "id": "mueller-gruppe",
       "name": "Unternehmensgruppe Theo Müller",
-      "reason": "Eigentümer Theo Müller hat dem Handelsblatt im Dezember 2023 mehrere private Treffen mit AfD-Chefin Alice Weidel bestätigt und sich später für eine Zusammenarbeit von CDU und AfD ausgesprochen.",
+      "reason": "Eigentümer Theo Müller bestätigte Anfang Dezember 2023 Kontakte zu AfD-Chefin Alice Weidel; dem Handelsblatt sagte er, er habe sich bereits öfter mit ihr getroffen. Im September 2026 forderte er laut dpa und Welt am Sonntag Bundeskanzler Merz auf, mit Unterstützung der AfD zu regieren („Schwarz und Blau“).",
       "sourceUrl": "https://www.leinetal24.de/wirtschaft/treffen-alice-weidel-freundin-kontakt-afd-theo-mueller-muellermilch-zr-92812125.html",
+      "sources": [
+        {
+          "label": "leinetal24: Müller bestätigt Treffen mit Weidel",
+          "url": "https://www.leinetal24.de/wirtschaft/treffen-alice-weidel-freundin-kontakt-afd-theo-mueller-muellermilch-zr-92812125.html"
+        },
+        {
+          "label": "leinetal24/dpa (Sept. 2026): Müller fordert „Schwarz-Blau“",
+          "url": "https://www.leinetal24.de/welt/molkerei-unternehmer-mueller-fordert-merz-zu-schwarz-blau-auf-zr-94488950.html"
+        }
+      ],
+      "sourceCheckedAt": "2026-11-29",
       "brands": [
-        "Müller",
         "Müllermilch",
         "Molkerei Müller",
         "Molkerei Alois Müller",
@@ -23,8 +33,14 @@
         "Molkerei Weihenstephan",
         "Sachsenmilch",
         "Landliebe",
-        "Käserei Loose",
+        "Käserei Loose"
+      ],
+      "ambiguousBrands": [
+        "Müller",
         "Loose"
+      ],
+      "barcodePrefixes": [
+        "4025500"
       ],
       "plantCodes": [
         "DE BY 718 EG"
