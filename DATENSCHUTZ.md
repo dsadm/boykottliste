@@ -7,7 +7,7 @@ Diese Erklärung gilt für die Android-App **Ohne mich** (im Play Store „Ohne 
 ## Das Wichtigste
 
 - Die App braucht kein Konto, zeigt keine Werbung und enthält kein eigenes Tracking.
-- Wir betreiben keinen Server und erhalten über die App keine Daten von dir.
+- Wir betreiben keinen Server und erhalten über die App keine Daten von dir, außer du schreibst uns selbst.
 - Verlauf, eigene Einträge und Fehltreffer liegen auf deinem Gerät.
 - Um Produkte nachzuschlagen, sendet die App Barcodes an Open Food Facts. Die Boykottliste lädt sie von GitHub. Die Barcode-Erkennung von Google sendet technische Nutzungsdaten an Google.
 
@@ -69,6 +69,7 @@ GitHub und Google können Daten auch in den USA verarbeiten. Wie lange die Anbie
 ## Was nur auf deinen Wunsch geschieht
 
 - **Fehler melden** öffnet GitHub im Browser. Eintrag, Produkt und Barcode sind dort schon eingetragen und gehen mit dem Öffnen der Seite an GitHub. Veröffentlicht wird die Meldung erst, wenn du sie absendest; sie ist dann mit deinem GitHub-Namen öffentlich sichtbar.
+- **Feedback senden** öffnet einen Entwurf in deiner E-Mail-App. App-Version, Android-Version und Gerätemodell sind dort schon eingetragen; du kannst sie vor dem Senden löschen. Schickst du die E-Mail ab, erhalten wir deine E-Mail-Adresse und was du schreibst. Wir nutzen das nur, um dir zu antworten und Fehler zu beheben.
 - **Teilen** gibt den Text zum Ergebnis an die App weiter, die du auswählst.
 - **Exportieren** speichert deine eigenen Einträge als Datei an dem Ort, den du wählst.
 - **Links** zu Quellen oder Open Food Facts öffnen sich im Browser. Dort gelten die Regeln der jeweiligen Seite.
@@ -83,7 +84,7 @@ GitHub und Google können Daten auch in den USA verarbeiten. Wie lange die Anbie
 
 Du hast nach der DSGVO das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Datenübertragbarkeit. Einer Verarbeitung aus berechtigtem Interesse kannst du widersprechen, eine Einwilligung jederzeit widerrufen. Außerdem kannst du dich bei einer Datenschutz-Aufsichtsbehörde beschweren.
 
-Schreib uns dazu an die oben genannte Adresse. Weil wir selbst keine Daten aus der App erhalten, können wir zu einzelnen Nutzern meist keine Auskunft geben. Für Daten bei Open Food Facts, GitHub oder Google wende dich bitte an diese Anbieter.
+Schreib uns dazu an die oben genannte Adresse. Weil wir außer deinen Nachrichten keine Daten aus der App erhalten, können wir zu einzelnen Nutzern meist keine Auskunft geben. Für Daten bei Open Food Facts, GitHub oder Google wende dich bitte an diese Anbieter.
 
 ## Änderungen
 
