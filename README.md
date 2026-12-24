@@ -1,6 +1,6 @@
 # Boykottliste
 
-Liste von Konzernen, Marken und Werken für die App **Boykott-Scanner**.
+Liste von Konzernen, Marken und Werken für die App **Ohne mich** (bis Version 1.14: „Boykott-Scanner“).
 Die App lädt [`boycott.json`](boycott.json) höchstens einmal täglich von hier:
 
 ```
