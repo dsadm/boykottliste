@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "companies": [
     {
       "id": "mueller-gruppe",
@@ -116,6 +116,360 @@
       "name": "Verbindungen zur AfD",
       "description": "Unternehmen, deren Eigentümer oder Inhaber laut den genannten Quellen Kontakte zur AfD haben oder dort ein Amt hatten.",
       "onByDefault": true
+    },
+    {
+      "id": "russland",
+      "name": "Geschäft in Russland",
+      "description": "Lebensmittelhersteller, die laut den genannten Quellen weiter Geschäft, Werke oder Tochtergesellschaften in Russland haben.",
+      "onByDefault": false,
+      "companies": [
+        {
+          "id": "mondelez",
+          "name": "Mondelez International",
+          "reason": "Laut FoodNavigator (Oktober 2026) hat Mondelez weiterhin Geschäft oder Vermögen in Russland. Konzernchef Dirk Van de Put sagte der BBC laut Gamereactor (Juni 2026), das Unternehmen zahle in Russland Steuern, die dem Krieg helfen, und er sei darüber nicht glücklich. Neue Investitionen und Werbung dort hat Mondelez nach eigenen Angaben gestoppt.",
+          "sourceUrl": "https://www.foodnavigator.com/Article/2026/10/16/nestle-case-raises-russia-business-risks/",
+          "sources": [
+            {
+              "label": "FoodNavigator (16.10.2026): Konzerne mit Geschäft oder Vermögen in Russland",
+              "url": "https://www.foodnavigator.com/Article/2026/10/16/nestle-case-raises-russia-business-risks/"
+            },
+            {
+              "label": "Gamereactor (17.6.2026): Mondelez verteidigt Geschäft in Russland",
+              "url": "https://www.gamereactor.eu/cadbury-owner-mondelez-defends-continuing-operations-in-russia-1736323/"
+            },
+            {
+              "label": "Mondelez: Marken (Zugehörigkeit)",
+              "url": "https://www.mondelezinternational.com/our-brands/"
+            }
+          ],
+          "sourceCheckedAt": "2026-12-24",
+          "brands": [
+            "Milka",
+            "Oreo",
+            "Philadelphia",
+            "Toblerone",
+            "TUC",
+            "Daim",
+            "Côte d'Or",
+            "belVita"
+          ],
+          "ambiguousBrands": [
+            "LU"
+          ],
+          "barcodePrefixes": [
+            "762220",
+            "762221",
+            "762230",
+            "762240"
+          ],
+          "plantCodes": []
+        },
+        {
+          "id": "pepsico",
+          "name": "PepsiCo",
+          "reason": "Laut eigenem Quartalsbericht machte PepsiCo in den zwölf Wochen bis zum 21. März 2026 vier Prozent seines Konzernumsatzes in Russland. Laut FoodNavigator (Oktober 2026) hat PepsiCo weiterhin Geschäft oder Vermögen in Russland.",
+          "sourceUrl": "https://investors.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/q1-2026-form-10q.pdf",
+          "sources": [
+            {
+              "label": "PepsiCo: Quartalsbericht Q1 2026 (PDF, englisch)",
+              "url": "https://investors.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/q1-2026-form-10q.pdf"
+            },
+            {
+              "label": "FoodNavigator (16.10.2026): Konzerne mit Geschäft oder Vermögen in Russland",
+              "url": "https://www.foodnavigator.com/Article/2026/10/16/nestle-case-raises-russia-business-risks/"
+            }
+          ],
+          "sourceCheckedAt": "2026-12-24",
+          "brands": [
+            "Pepsi",
+            "Lay's",
+            "Doritos",
+            "Cheetos",
+            "Rockstar",
+            "Schwip Schwap",
+            "7Up",
+            "Gatorade"
+          ],
+          "ambiguousBrands": [],
+          "barcodePrefixes": [],
+          "plantCodes": []
+        },
+        {
+          "id": "mars",
+          "name": "Mars",
+          "reason": "Laut Interfax (Mai 2026) baut Mars sein Werk im russischen Stupino aus; fertig werden soll der Ausbau im Juni 2027. Laut FoodNavigator (Oktober 2026) hat Mars weiterhin Geschäft oder Vermögen in Russland.",
+          "sourceUrl": "https://interfax.com/newsroom/top-stories/117564/",
+          "sources": [
+            {
+              "label": "Interfax (14.5.2026): Mars baut Werk Stupino aus",
+              "url": "https://interfax.com/newsroom/top-stories/117564/"
+            },
+            {
+              "label": "FoodNavigator (16.10.2026): Konzerne mit Geschäft oder Vermögen in Russland",
+              "url": "https://www.foodnavigator.com/Article/2026/10/16/nestle-case-raises-russia-business-risks/"
+            },
+            {
+              "label": "Mars: Marken (Zugehörigkeit)",
+              "url": "https://www.mars.com/our-brands"
+            }
+          ],
+          "sourceCheckedAt": "2026-12-24",
+          "brands": [
+            "Snickers",
+            "Twix",
+            "Bounty",
+            "Milky Way",
+            "Maltesers",
+            "M&M's",
+            "Balisto",
+            "Skittles",
+            "Airwaves",
+            "Wrigley",
+            "Ben's Original",
+            "Miracoli",
+            "Pringles"
+          ],
+          "ambiguousBrands": [
+            "Mars",
+            "Extra",
+            "Orbit",
+            "Celebrations"
+          ],
+          "barcodePrefixes": [
+            "5000159",
+            "4009900",
+            "4002359"
+          ],
+          "plantCodes": []
+        },
+        {
+          "id": "ferrero",
+          "name": "Ferrero",
+          "reason": "Die russische Ferrero-Gesellschaft setzte laut TAdviser 2025 nach ihrem Jahresabschluss 80,4 Milliarden Rubel um, 18 Prozent mehr als im Vorjahr. Ihr Produktionsstandort liegt im Gebiet Wladimir. Laut FoodNavigator (Oktober 2026) hat Ferrero weiterhin Geschäft oder Vermögen in Russland.",
+          "sourceUrl": "https://www.tadviser.ru/index.php/%D0%9A%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F:%D0%A4%D0%B5%D1%80%D1%80%D0%B5%D1%80%D0%BE_%D0%A0%D1%83%D1%81%D1%81%D0%B8%D1%8F_(Ferrero)",
+          "sources": [
+            {
+              "label": "TAdviser (2026, russisch): Umsatz und Werk von Ferrero in Russland",
+              "url": "https://www.tadviser.ru/index.php/%D0%9A%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F:%D0%A4%D0%B5%D1%80%D1%80%D0%B5%D1%80%D0%BE_%D0%A0%D1%83%D1%81%D1%81%D0%B8%D1%8F_(Ferrero)"
+            },
+            {
+              "label": "FoodNavigator (16.10.2026): Konzerne mit Geschäft oder Vermögen in Russland",
+              "url": "https://www.foodnavigator.com/Article/2026/10/16/nestle-case-raises-russia-business-risks/"
+            },
+            {
+              "label": "Ferrero: Marken (Zugehörigkeit)",
+              "url": "https://www.ferrero.com/de/de/unsere-marken"
+            }
+          ],
+          "sourceCheckedAt": "2026-12-26",
+          "brands": [
+            "Ferrero",
+            "Nutella",
+            "Hanuta",
+            "Giotto",
+            "Mon Chéri",
+            "Yogurette",
+            "Raffaello",
+            "Ferrero Rocher",
+            "Ferrero Küsschen",
+            "Tic Tac"
+          ],
+          "ambiguousBrands": [
+            "Kinder",
+            "Duplo"
+          ],
+          "barcodePrefixes": [
+            "8000500",
+            "4008400"
+          ],
+          "plantCodes": []
+        },
+        {
+          "id": "lactalis",
+          "name": "Lactalis",
+          "reason": "Lactalis setzte in Russland laut TAdviser 2025 rund 18,2 Milliarden Rubel um, sieben Prozent mehr als im Vorjahr. Laut FoodNavigator (Oktober 2026) hat Lactalis weiterhin Geschäft oder Vermögen in Russland.",
+          "sourceUrl": "https://www.tadviser.ru/index.php/%D0%9A%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F:%D0%9B%D0%B0%D0%BA%D1%82%D0%B0%D0%BB%D0%B8%D1%81_%D0%92%D0%BE%D1%81%D1%82%D0%BE%D0%BA_(Lactalis)",
+          "sources": [
+            {
+              "label": "TAdviser (2026, russisch): Umsatz von Lactalis in Russland",
+              "url": "https://www.tadviser.ru/index.php/%D0%9A%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F:%D0%9B%D0%B0%D0%BA%D1%82%D0%B0%D0%BB%D0%B8%D1%81_%D0%92%D0%BE%D1%81%D1%82%D0%BE%D0%BA_(Lactalis)"
+            },
+            {
+              "label": "FoodNavigator (16.10.2026): Konzerne mit Geschäft oder Vermögen in Russland",
+              "url": "https://www.foodnavigator.com/Article/2026/10/16/nestle-case-raises-russia-business-risks/"
+            },
+            {
+              "label": "Lactalis: Marken (Zugehörigkeit)",
+              "url": "https://www.lactalis.de/marken/unsere-marken"
+            }
+          ],
+          "sourceCheckedAt": "2026-12-26",
+          "brands": [
+            "Galbani",
+            "Salakis",
+            "Leerdammer",
+            "Omira",
+            "MinusL"
+          ],
+          "ambiguousBrands": [
+            "Président"
+          ],
+          "barcodePrefixes": [
+            "3155251",
+            "3228021"
+          ],
+          "plantCodes": []
+        },
+        {
+          "id": "bonduelle",
+          "name": "Bonduelle",
+          "reason": "Laut eigenem Geschäftsbericht war Bonduelle im Geschäftsjahr 2025/2026 weiter über Tochtergesellschaften in Russland tätig. Mit Kunden dort setzte der Konzern 208,6 Millionen Euro um, 9,5 Prozent des Konzernumsatzes. Das Werk in der Region Belgorod stand still. Bonduelle begründet das Geschäft damit, die Versorgung der Bevölkerung mit Lebensmitteln zu sichern.",
+          "sourceUrl": "https://www.bonduelle.com/app/uploads/2026/11/Bonduelle_URD_EN_2025-2026_assemblage_MEL.pdf",
+          "sources": [
+            {
+              "label": "Bonduelle: Geschäftsbericht 2025/2026 (PDF, englisch)",
+              "url": "https://www.bonduelle.com/app/uploads/2026/11/Bonduelle_URD_EN_2025-2026_assemblage_MEL.pdf"
+            },
+            {
+              "label": "FoodNavigator (16.10.2026): Konzerne mit Geschäft oder Vermögen in Russland",
+              "url": "https://www.foodnavigator.com/Article/2026/10/16/nestle-case-raises-russia-business-risks/"
+            }
+          ],
+          "sourceCheckedAt": "2026-12-26",
+          "brands": [
+            "Bonduelle"
+          ],
+          "ambiguousBrands": [],
+          "barcodePrefixes": [],
+          "plantCodes": []
+        },
+        {
+          "id": "hochland",
+          "name": "Hochland",
+          "reason": "Laut topagrar (Mai 2026) führte die russische Tochtergesellschaft von Hochland ihr Geschäft 2025 stabil weiter. Yahoo Finance nennt Hochland im Oktober 2026 unter den Konzernen, die weiterhin russische Tochtergesellschaften unterhalten.",
+          "sourceUrl": "https://www.topagrar.com/rind/news/molkerei-hochland-schaut-zufrieden-auf-das-jahr-2025-20025386.html",
+          "sources": [
+            {
+              "label": "topagrar (9.5.2026): Hochland zum Geschäftsjahr 2025",
+              "url": "https://www.topagrar.com/rind/news/molkerei-hochland-schaut-zufrieden-auf-das-jahr-2025-20025386.html"
+            },
+            {
+              "label": "Yahoo Finance (2.10.2026): Storck, Hochland und Ehrmann mit russischen Tochtergesellschaften",
+              "url": "https://de.finance.yahoo.com/nachrichten/gerhard-schroder-bekommt-neuen-job-163335175.html"
+            },
+            {
+              "label": "Hochland: Marken (Zugehörigkeit)",
+              "url": "https://www.hochland-group.com/de/marken-produktwelten/marken"
+            }
+          ],
+          "sourceCheckedAt": "2026-12-24",
+          "brands": [
+            "Almette",
+            "Grünländer",
+            "Patros",
+            "Simply V"
+          ],
+          "ambiguousBrands": [
+            "Hochland",
+            "Gervais"
+          ],
+          "barcodePrefixes": [
+            "4002468",
+            "4002671"
+          ],
+          "plantCodes": []
+        },
+        {
+          "id": "ehrmann",
+          "name": "Ehrmann",
+          "reason": "Ehrmann nennt auf seiner Website zwei Produktionsstandorte in Russland als Teil der Unternehmensgruppe (Seite ohne Datum, abgerufen im Dezember 2026). Yahoo Finance nennt Ehrmann im Oktober 2026 unter den Konzernen, die weiterhin russische Tochtergesellschaften unterhalten.",
+          "sourceUrl": "https://www.ehrmann.de/unternehmen/ehrmann-die-familien-molkerei-aus-dem-allgaeu/",
+          "sources": [
+            {
+              "label": "Ehrmann: Unternehmensseite mit Standorten in Russland",
+              "url": "https://www.ehrmann.de/unternehmen/ehrmann-die-familien-molkerei-aus-dem-allgaeu/"
+            },
+            {
+              "label": "Yahoo Finance (2.10.2026): Storck, Hochland und Ehrmann mit russischen Tochtergesellschaften",
+              "url": "https://de.finance.yahoo.com/nachrichten/gerhard-schroder-bekommt-neuen-job-163335175.html"
+            },
+            {
+              "label": "Ehrmann: Marken (Zugehörigkeit)",
+              "url": "https://www.ehrmann.de/"
+            }
+          ],
+          "sourceCheckedAt": "2026-12-24",
+          "brands": [
+            "Ehrmann",
+            "Almighurt",
+            "Grand Dessert"
+          ],
+          "ambiguousBrands": [],
+          "barcodePrefixes": [],
+          "plantCodes": []
+        },
+        {
+          "id": "storck",
+          "name": "Storck",
+          "reason": "Storck führt auf seiner Website eine Gesellschaft in Moskau unter seinen internationalen Vertriebsgesellschaften und Dependancen auf (Seite ohne Datum, abgerufen im Dezember 2026). Yahoo Finance nennt Storck im Oktober 2026 unter den Konzernen, die weiterhin russische Tochtergesellschaften unterhalten.",
+          "sourceUrl": "https://www.storck.com/de/laenderauswahl",
+          "sources": [
+            {
+              "label": "Storck: Länderübersicht mit Gesellschaft in Moskau",
+              "url": "https://www.storck.com/de/laenderauswahl"
+            },
+            {
+              "label": "Yahoo Finance (2.10.2026): Storck, Hochland und Ehrmann mit russischen Tochtergesellschaften",
+              "url": "https://de.finance.yahoo.com/nachrichten/gerhard-schroder-bekommt-neuen-job-163335175.html"
+            },
+            {
+              "label": "Storck: Marken (Zugehörigkeit)",
+              "url": "https://www.storck.com/de/marken/"
+            }
+          ],
+          "sourceCheckedAt": "2026-12-26",
+          "brands": [
+            "Storck",
+            "Toffifee",
+            "nimm2",
+            "Knoppers",
+            "Werther's Original",
+            "Dickmann's"
+          ],
+          "ambiguousBrands": [
+            "Merci",
+            "Riesen",
+            "Mamba"
+          ],
+          "barcodePrefixes": [
+            "4014400"
+          ],
+          "plantCodes": []
+        },
+        {
+          "id": "ritter-sport",
+          "name": "Ritter Sport",
+          "reason": "Der damalige Geschäftsführer Andreas Ronken sagte t-online im Dezember 2025, Russland mache etwa 20 Prozent des Geschäfts aus; ein Ausstieg würde in Deutschland massiv Arbeitsplätze kosten. Schon im Juli 2024 erklärte das Unternehmen, weiter nach Russland zu liefern, dort aber nicht zu investieren. Die Gewinne aus dem Russlandgeschäft 2022 und 2023 (rund 1,51 Millionen und 940.000 Euro) spendete es nach eigenen Angaben an Hilfsorganisationen in der Ukraine.",
+          "sourceUrl": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101042022/ritter-sport-schoko-krise-haelt-an-schokolade-tafeln-bleiben-bei-100-gramm.html",
+          "sources": [
+            {
+              "label": "t-online (Dez. 2025): Interview mit Ritter-Sport-Chef Andreas Ronken",
+              "url": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101042022/ritter-sport-schoko-krise-haelt-an-schokolade-tafeln-bleiben-bei-100-gramm.html"
+            },
+            {
+              "label": "Ritter Sport (2.7.2024): Fragen und Antworten zu Russland",
+              "url": "https://blog.ritter-sport.de/2024/07/02/russlandfaq/"
+            }
+          ],
+          "sourceCheckedAt": "2026-12-26",
+          "brands": [
+            "Ritter Sport"
+          ],
+          "ambiguousBrands": [],
+          "barcodePrefixes": [],
+          "plantCodes": []
+        }
+      ]
     }
   ]
 }
