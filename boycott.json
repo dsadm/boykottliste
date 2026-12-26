@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "companies": [
     {
       "id": "mueller-gruppe",
@@ -86,35 +86,13 @@
         "DE BY 718 EG"
       ],
       "topic": "afd"
-    },
-    {
-      "id": "spreewaelder-hirsemuehle",
-      "name": "Spreewälder Hirsemühle",
-      "reason": "Laut Utopia (Oktober 2019) war Inhaber Jan Plessow damals Mitglied des Vorstands der AfD Spree-Neiße. Alnatura, dennree, Weiling, Biomare und BioCompany nahmen die Produkte deshalb 2019 aus dem Sortiment; Correctiv bestätigte die Auslistung 2025. Ob er heute noch Funktionen in der AfD hat, ist nicht belegt (Stand der Quellen: 2019).",
-      "sourceUrl": "https://utopia.de/alnatura-afd-hirse-dennree-biomare_159859/",
-      "sources": [
-        {
-          "label": "Utopia (Okt. 2019): Alnatura listet „AfD-Hirse“ aus",
-          "url": "https://utopia.de/alnatura-afd-hirse-dennree-biomare_159859/"
-        },
-        {
-          "label": "Correctiv (Nov. 2025): Faktencheck zur Auslistung 2019",
-          "url": "https://correctiv.org/faktencheck/2025/11/14/erika-steinbach-wollte-alnatura-boykottieren-und-verdrehte-dabei-ein-ereignis-aus-2019/"
-        }
-      ],
-      "sourceCheckedAt": "2026-11-29",
-      "brands": [
-        "Spreewälder Hirsemühle"
-      ],
-      "plantCodes": [],
-      "topic": "afd"
     }
   ],
   "topics": [
     {
       "id": "afd",
       "name": "Verbindungen zur AfD",
-      "description": "Unternehmen, deren Eigentümer oder Inhaber laut den genannten Quellen Kontakte zur AfD haben oder dort ein Amt hatten.",
+      "description": "Unternehmen, deren Eigentümer laut den genannten Quellen Kontakte zur AfD haben.",
       "onByDefault": true
     },
     {
