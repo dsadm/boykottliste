@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "companies": [
     {
       "id": "mueller-gruppe",
@@ -84,7 +84,8 @@
       ],
       "plantCodes": [
         "DE BY 718 EG"
-      ]
+      ],
+      "topic": "afd"
     },
     {
       "id": "spreewaelder-hirsemuehle",
@@ -105,7 +106,16 @@
       "brands": [
         "Spreewälder Hirsemühle"
       ],
-      "plantCodes": []
+      "plantCodes": [],
+      "topic": "afd"
+    }
+  ],
+  "topics": [
+    {
+      "id": "afd",
+      "name": "Verbindungen zur AfD",
+      "description": "Unternehmen, deren Eigentümer oder Inhaber laut den genannten Quellen Kontakte zur AfD haben oder dort ein Amt hatten.",
+      "onByDefault": true
     }
   ]
 }

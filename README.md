@@ -19,7 +19,7 @@ Es fehlt dann nur noch, was falsch ist, am besten mit Quelle.
 
 ```json
 {
-  "version": 4,
+  "version": 5,
   "companies": [
     {
       "id": "eindeutige-id",
@@ -32,7 +32,23 @@ Es fehlt dann nur noch, was falsch ist, am besten mit Quelle.
       "brands": ["Eindeutige Marke A", "Eindeutige Marke B"],
       "ambiguousBrands": ["Allerweltsname"],
       "barcodePrefixes": ["4025500"],
-      "plantCodes": ["DE BY 718 EG"]
+      "plantCodes": ["DE BY 718 EG"],
+      "topic": "thema-a"
+    }
+  ],
+  "topics": [
+    {
+      "id": "thema-a",
+      "name": "Name des Themas",
+      "description": "Ein Satz, worum es geht.",
+      "onByDefault": true
+    },
+    {
+      "id": "thema-b",
+      "name": "Neues Thema",
+      "description": "Ein Satz, worum es geht.",
+      "onByDefault": false,
+      "companies": []
     }
   ]
 }
@@ -52,6 +68,19 @@ Einträge ohne Name, Grund oder Marke/Werk überspringt die App stillschweigend.
 - **`barcodePrefixes`**: Hersteller-Nummern am Anfang des EAN-Barcodes (3 bis 12 Ziffern), die nachweislich zum Konzern gehören.
 - **`plantCodes`**: Identitätskennzeichen (das Oval auf der Packung) von Werken, die dem Konzern gehören, nicht von reinen Auftragsherstellern.
 
+- **`topic`**: Optional, `id` des Themas, zu dem der Eintrag gehört. Ohne Thema (oder mit unbekannter `id`) gilt der Eintrag immer.
+
+### Themen
+
+In der App (ab Version 1.21) schaltet jede Person Themen selbst ein und aus. Einträge ausgeschalteter Themen lösen keinen Treffer aus.
+
+- **`id`**: Bleibt dauerhaft gleich, denn daran hängt die Wahl in der App.
+- **`name`** (Pflicht) und **`description`**: Stehen in der App neben dem Schalter.
+- **`onByDefault`**: Ob das Thema gilt, solange jemand nichts gewählt hat. Fehlt die Angabe, ist es aus.
+- **`companies`**: Einträge des Themas, im gleichen Format wie oben, aber ohne `topic`.
+
+**Neue Themen immer mit eigenen `companies` anlegen**, nicht über `topic` in der oberen Liste: App-Versionen bis 1.20 kennen keine Themen und würden Einträge aus der oberen Liste für alle anzeigen. Einträge innerhalb eines Themas ignorieren sie.
+
 ### Obergrenzen
 
 Was darüber hinausgeht, schneidet die App ab oder lehnt die Liste ab:
@@ -60,6 +89,7 @@ Was darüber hinausgeht, schneidet die App ab oder lehnt die Liste ab:
 |---|---|
 | Datei | 1 MB |
 | Konzerne | 5.000 |
+| Themen | 50 |
 | Marken pro Konzern (`brands` + `ambiguousBrands`) | 300 |
 | Werke pro Konzern | 50 |
 | Barcode-Präfixe pro Konzern | 20 |
